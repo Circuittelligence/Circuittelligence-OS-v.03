@@ -1,0 +1,5 @@
+{
+  "name": "FORMASystem Explorer",
+  "description": "A multi-runtime explorer for the FORMASystem deterministic epistemic admission control system.",
+  "requestFramePermissions": []
+}

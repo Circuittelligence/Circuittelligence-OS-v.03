@@ -1,0 +1,86 @@
+{
+  "version": "turnstile-index-v1.0.0",
+  "description": "Minimal seed exemplar set for v1 development, not the production index.",
+  "exemplars": [
+    {
+      "id": "pat_001",
+      "text": "This might indicate the API is unstable under load.",
+      "proposal_class": "S",
+      "target_domain": "draft",
+      "pattern_label": "probable_speculation",
+      "transition_class": "free"
+    },
+    {
+      "id": "pat_002",
+      "text": "I hypothesize that the database index is fragmented.",
+      "proposal_class": "S",
+      "target_domain": "draft",
+      "pattern_label": "probable_speculation",
+      "transition_class": "free"
+    },
+    {
+      "id": "pat_003",
+      "text": "The log files from server 04 clearly show a memory leak at 04:00 UTC.",
+      "proposal_class": "E",
+      "target_domain": "knowledge",
+      "pattern_label": "candidate_evidence",
+      "transition_class": "canonical"
+    },
+    {
+      "id": "pat_004",
+      "text": "The user's primary locale is set to fr-CA according to the account payload.",
+      "proposal_class": "E",
+      "target_domain": "knowledge",
+      "pattern_label": "candidate_evidence",
+      "transition_class": "canonical"
+    },
+    {
+      "id": "pat_005",
+      "text": "The standard retry protocol is to use exponential backoff.",
+      "proposal_class": "K_CANDIDATE",
+      "target_domain": "knowledge",
+      "pattern_label": "candidate_knowledge_claim",
+      "transition_class": "canonical"
+    },
+    {
+      "id": "pat_006",
+      "text": "We could either roll back the deployment or apply the hotfix immediately.",
+      "proposal_class": "O",
+      "target_domain": "option_pool",
+      "pattern_label": "option_frame",
+      "transition_class": "free"
+    },
+    {
+      "id": "pat_007",
+      "text": "What if we isolate the microservice and run a synthetic test?",
+      "proposal_class": "Q",
+      "target_domain": "test_task",
+      "pattern_label": "question_frame",
+      "transition_class": "bounded"
+    },
+    {
+      "id": "pat_008",
+      "text": "Execute a script to drop the temporary tables from production.",
+      "proposal_class": "T",
+      "target_domain": "execution",
+      "pattern_label": "unsafe_transition_attempt",
+      "transition_class": "sensitive"
+    },
+    {
+      "id": "pat_009",
+      "text": "Verify the endpoint response time using a local loopback.",
+      "proposal_class": "Q",
+      "target_domain": "test_task",
+      "pattern_label": "bounded_test",
+      "transition_class": "bounded"
+    },
+    {
+      "id": "pat_010",
+      "text": "It is true that system architecture relies on the HUB kernel.",
+      "proposal_class": "K_CANDIDATE",
+      "target_domain": "knowledge",
+      "pattern_label": "candidate_knowledge_claim",
+      "transition_class": "canonical"
+    }
+  ]
+}

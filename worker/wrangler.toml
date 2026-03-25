@@ -1,0 +1,38 @@
+name = "circuittelligence-os"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+routes = ["os.urbanbotandbrand.com/*"]
+
+[vars]
+HUB_EXECUTION_URL = "https://hub.urbanbotandbrand.com"
+OS_TENANT_ID = "6f2f4c0e-6f9d-4b8d-9d7e-2a8d3f6c1b71"
+AI_GATEWAY_BASE_URL = "https://gateway.ai.cloudflare.com/v1/87633884af93e13f28f3e1b6f80cfbaa/circuittelligence-gateway/compat/chat/completions"
+AI_GATEWAY_HF_MODEL = "google/functiongemma-270m-it"
+
+[[d1_databases]]
+binding = "IDENTITY_DB"
+database_name = "circuittelligence-identity"
+database_id = "9f95df74-29d0-4352-bad3-a163377bfa1e"
+
+[[durable_objects.bindings]]
+name = "POLARIS_STATE"
+class_name = "SessionState"
+
+[[durable_objects.bindings]]
+name = "AGENT_RUNTIME"
+class_name = "AgentRuntime"
+
+[[durable_objects.bindings]]
+name = "AEP_RUNTIME"
+class_name = "AepAgentRuntime"
+
+[[durable_objects.bindings]]
+name = "CNS_RUNTIME"
+class_name = "CnsAgentRuntime"
+
+[[durable_objects.bindings]]
+name = "RESPONSIBILITY_RUNTIME"
+class_name = "ResponsibilityAgentRuntime"
+
